@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest
+httpx
+ruff
+mlflow==3.18.2

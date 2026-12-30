@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars (never committed) and check every line.
+owner        = "YOUR_USERNAME"  # CHANGE: put your own value here
+prefix       = "ai381-yourname"  # CHANGE: put your own value here
+location     = "swedencentral"
+image        = "ghcr.io/your_username/ai381-churn-service" # CHANGE if your Lab 3 image has another name
+image_tag    = "<short-commit-sha>"                 # CHANGE: the 7-character SHA of your Lab 3 image
+budget_email = "your_email@example.com"  # CHANGE: put your own value here
