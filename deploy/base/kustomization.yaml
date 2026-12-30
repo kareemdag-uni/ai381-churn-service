@@ -11,5 +11,5 @@ resources:
   - servicemonitor.yaml
 images:
   - name: churn-api
-    newName: ghcr.io/kareemdag-uni/ai381-churn-service  # CHANGE: put your own value here
-    newTag: YOUR_COMMIT_SHA  # CHANGE: put your own value here
+    newName: ghcr.io/kareemdag-uni/ai381-churn-service
+    newTag: 04ec9e196e6daa2dd6d1aacaec8968deafdc6d64
