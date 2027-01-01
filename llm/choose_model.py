@@ -23,7 +23,7 @@ ENV_FILE = Path(__file__).resolve().parent / ".env"
 
 def run(cmd: list[str]) -> str:
     try:
-        return subprocess.run(cmd, capture_output=True, text=True, timeout=30).stdout.strip()
+        return subprocess.run(cmd, capture_output=True, text=True, timeout=30).stdout.strip()  # noqa: PLW1510
     except (OSError, subprocess.SubprocessError):
         return ""
 

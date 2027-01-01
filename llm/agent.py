@@ -73,7 +73,7 @@ def get_client():
 
 
 def strip_thinking(text: str) -> str:
-    return re.sub(r"<think>.*?</think>", "", text or "", flags=re.S).strip()
+    return re.sub(r"<think>.*?</think>", "", text or "", flags=re.S).strip()  # noqa: FURB167
 
 
 @trace(SpanType.RETRIEVER)

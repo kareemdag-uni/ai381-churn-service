@@ -98,7 +98,7 @@ def main() -> int:
         with mlflow.start_run(run_name="golden-set"):
             mlflow.log_metrics({"exact_match": exact_rate, **({"judge": judge_rate} if judge_rate is not None else {})})
             mlflow.log_artifact(a.out)
-    except Exception as err:  # MLflow is optional here: CI may not have a tracking server
+    except Exception as err:  # MLflow is optional here: CI may not have a tracking server  # noqa: BLE001
         print("MLflow logging skipped:", err)
 
     failed = exact_rate < a.threshold or (judge_rate is not None and judge_rate < a.threshold)
