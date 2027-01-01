@@ -12,4 +12,4 @@ resources:
 images:
   - name: churn-api
     newName: ghcr.io/kareemdag-uni/ai381-churn-service
-    newTag: 04f2f3cacb4f54ca354c8d4cf99caf8a0d190260
+    newTag: 5acc3043b451f043f1e4370d14686a27391d1d12
