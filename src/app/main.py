@@ -76,3 +76,4 @@ def predict(customer: Customer):
     PREDICTIONS.observe(p)
     return {"churn_probability": round(p, 3), "model_version": meta.get("model_version")}
 # lab5 demo
+# test release
